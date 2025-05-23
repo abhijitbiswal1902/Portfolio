@@ -1,16 +1,18 @@
 
 "use client";
 import Link from 'next/link';
-import { Briefcase, User, Lightbulb, Mail, Menu, Mountain } from 'lucide-react';
+import { User, Code, Briefcase, Award, MessageSquare, Menu, GitMerge, Star } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
+import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { useState, useEffect } from 'react';
 
 const navLinks = [
+  { href: '#about', label: 'About Me', icon: <User className="h-5 w-5" /> },
+  { href: '#tech-stack', label: 'Tech Stack', icon: <Code className="h-5 w-5" /> },
   { href: '#projects', label: 'Projects', icon: <Briefcase className="h-5 w-5" /> },
-  { href: '#about', label: 'About', icon: <User className="h-5 w-5" /> },
-  { href: '#ai-assistant', label: 'AI Assistant', icon: <Lightbulb className="h-5 w-5" /> },
-  { href: '#contact', label: 'Contact', icon: <Mail className="h-5 w-5" /> },
+  { href: '#experience', label: 'Experience', icon: <GitMerge className="h-5 w-5" /> },
+  { href: '#achievements', label: 'Achievements', icon: <Award className="h-5 w-5" /> },
+  { href: '#contact', label: 'Contact', icon: <MessageSquare className="h-5 w-5" /> },
 ];
 
 export default function Header() {
@@ -25,15 +27,28 @@ export default function Header() {
   const closeSheet = () => setIsSheetOpen(false);
 
   if (!isMounted) {
-    return null; // Or a loading skeleton for the header
+    // Optional: return a placeholder or null to avoid SSR mismatch for Sheet
+    return (
+      <header className="bg-background/80 backdrop-blur-sm">
+        <div className="container flex h-16 max-w-screen-2xl items-center justify-between px-4 md:px-6">
+          <Link href="/" className="text-xl font-bold text-primary transition-colors hover:text-accent">
+            Rohan Naik
+          </Link>
+          <div className="md:hidden">
+            <Button variant="outline" size="icon" aria-label="Toggle navigation menu">
+              <Menu className="h-6 w-6" />
+            </Button>
+          </div>
+        </div>
+      </header>
+    );
   }
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+    <header className="bg-background/80 backdrop-blur-sm">
       <div className="container flex h-16 max-w-screen-2xl items-center justify-between px-4 md:px-6">
-        <Link href="/" className="flex items-center gap-2 text-lg font-semibold text-primary transition-colors hover:text-accent">
-          <Mountain className="h-7 w-7" />
-          <span className="font-bold">FolioForge</span>
+        <Link href="/" className="text-xl font-bold text-primary transition-colors hover:text-accent">
+          Rohan Naik
         </Link>
         
         <nav className="hidden md:flex gap-6 items-center">
@@ -41,7 +56,7 @@ export default function Header() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-foreground/70 transition-colors hover:text-accent"
+              className="text-sm font-medium text-foreground/80 transition-colors hover:text-accent"
             >
               {link.label}
             </Link>
@@ -51,33 +66,29 @@ export default function Header() {
         <div className="md:hidden">
           <Sheet open={isSheetOpen} onOpenChange={setIsSheetOpen}>
             <SheetTrigger asChild>
-              <Button variant="outline" size="icon">
+              <Button variant="outline" size="icon" aria-label="Toggle navigation menu">
                 <Menu className="h-6 w-6" />
-                <span className="sr-only">Toggle navigation menu</span>
               </Button>
             </SheetTrigger>
-            <SheetContent side="right">
-              <SheetHeader className="mb-6">
-                <SheetTitle>
-                  <Link href="/" className="flex items-center gap-2 text-lg font-semibold text-primary" onClick={closeSheet}>
-                     <Mountain className="h-6 w-6" />
-                     <span>FolioForge</span>
-                  </Link>
-                </SheetTitle>
-              </SheetHeader>
-              <nav className="flex flex-col gap-4">
-                {navLinks.map((link) => (
-                  <Link
-                    key={link.href}
-                    href={link.href}
-                    className="flex items-center gap-3 rounded-md p-2 text-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
-                    onClick={closeSheet}
-                  >
-                    {link.icon}
-                    {link.label}
-                  </Link>
-                ))}
-              </nav>
+            <SheetContent side="right" className="bg-card border-border">
+              <div className="p-4">
+                <Link href="/" className="mb-6 block text-xl font-bold text-primary" onClick={closeSheet}>
+                   Rohan Naik
+                </Link>
+                <nav className="flex flex-col gap-4">
+                  {navLinks.map((link) => (
+                    <Link
+                      key={link.href}
+                      href={link.href}
+                      className="flex items-center gap-3 rounded-md p-3 text-foreground/90 transition-colors hover:bg-primary/10 hover:text-primary"
+                      onClick={closeSheet}
+                    >
+                      {link.icon}
+                      {link.label}
+                    </Link>
+                  ))}
+                </nav>
+              </div>
             </SheetContent>
           </Sheet>
         </div>

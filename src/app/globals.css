@@ -4,81 +4,44 @@
 
 @layer base {
   :root {
-    --background: 240 67% 94%; /* #E6E6FA Light Lavender */
-    --foreground: 271 100% 15%; /* #2E004F Dark Indigo Shade for text */
-    --card: 240 60% 97%; /* #F0F0FC Slightly whiter than background */
-    --card-foreground: 271 100% 15%; /* #2E004F */
-    --popover: 240 60% 97%; /* #F0F0FC */
-    --popover-foreground: 271 100% 15%; /* #2E004F */
-    --primary: 271 100% 25%; /* #4B0082 Deep Indigo */
-    --primary-foreground: 240 67% 94%; /* #E6E6FA Light Lavender for text on primary */
-    --secondary: 271 80% 88%; /* #D9C2F7 Lighter shade of primary/accent */
-    --secondary-foreground: 271 100% 20%; /* #3C006B Darker for contrast */
-    --muted: 240 50% 90%; /* #DCDCF0 Desaturated background */
-    --muted-foreground: 271 50% 40%; /* #603F7E Desaturated foreground */
-    --accent: 271 76% 53%; /* #8A2BE2 Soft Violet */
-    --accent-foreground: 0 0% 100%; /* #FFFFFF White for text on accent */
-    --destructive: 0 84.2% 60.2%;
+    --background: 222 83% 6%; /* Very dark blue, almost black */
+    --foreground: 210 40% 96%; /* Light grey/off-white for text */
+
+    --card: 222 70% 10%; /* Darker blue card, slightly lighter than page bg */
+    --card-foreground: 210 40% 94%;
+
+    --popover: 222 70% 9%; /* Popover background */
+    --popover-foreground: 210 40% 94%; /* Popover text */
+
+    --primary: 210 100% 70%; /* Brighter blue for headings, CTAs */
+    --primary-foreground: 222 83% 10%; /* Dark text on primary buttons for contrast */
+
+    --secondary: 240 50% 30%; /* A different blue/purple for secondary elements */
+    --secondary-foreground: 210 40% 92%;
+
+    --muted: 222 30% 20%; /* For less important elements or subtle backgrounds */
+    --muted-foreground: 210 30% 75%; /* Muted text */
+
+    --accent: 200 100% 65%; /* Cyan/Teal accent for links or specific highlights */
+    --accent-foreground: 222 83% 8%; /* Dark text on accent */
+
+    --destructive: 0 70% 55%;
     --destructive-foreground: 0 0% 98%;
-    --border: 240 40% 85%; /* #C7C7E0 */
-    --input: 240 40% 88%; /* #D1D1E5 */
-    --ring: 271 76% 53%; /* #8A2BE2 Accent for rings */
+
+    --border: 222 40% 18%; /* Subtle borders, slightly lighter than cards */
+    --input: 222 40% 15%; /* Input field background */
+    --ring: 210 100% 75%; /* Focus rings (brighter blue) */
     --radius: 0.5rem;
 
-    --chart-1: 271 76% 53%; /* Accent */
-    --chart-2: 271 100% 25%; /* Primary */
-    --chart-3: 271 80% 70%; 
-    --chart-4: 240 67% 80%;
-    --chart-5: 271 50% 60%;
-
-    /* Sidebar variables based on the new theme */
-    --sidebar-background: 271 100% 18%; /* Darker Indigo */
-    --sidebar-foreground: 240 67% 90%; /* Light Lavenderish */
-    --sidebar-primary: 271 76% 53%;    /* Accent (Soft Violet) */
-    --sidebar-primary-foreground: 0 0% 100%; /* White */
-    --sidebar-accent: 271 100% 30%;    /* Slightly Lighter Indigo */
-    --sidebar-accent-foreground: 240 67% 94%; /* Light Lavender */
-    --sidebar-border: 271 100% 15%;    /* Very Dark Indigo */
-    --sidebar-ring: 271 76% 53%;       /* Accent (Soft Violet) */
+    --chart-1: hsl(var(--primary));
+    --chart-2: hsl(var(--accent));
+    --chart-3: 220 80% 60%;
+    --chart-4: 200 70% 50%;
+    --chart-5: 250 70% 60%;
   }
 
-  .dark {
-    --background: 271 100% 10%; /* #1A0033 Dark Indigo Shade */
-    --foreground: 240 67% 94%; /* #E6E6FA Light Lavender text */
-    --card: 271 100% 15%; /* #2E004F Slightly lighter dark */
-    --card-foreground: 240 67% 94%;
-    --popover: 271 100% 15%;
-    --popover-foreground: 240 67% 94%;
-    --primary: 271 76% 65%; /* #A45EFF Lighter Soft Violet for dark mode primary */
-    --primary-foreground: 271 100% 10%; /* Dark text on light primary */
-    --secondary: 271 100% 25%; /* #4B0082 Original Deep Indigo */
-    --secondary-foreground: 240 67% 94%;
-    --muted: 271 100% 20%; /* #3C006B */
-    --muted-foreground: 240 50% 80%; /* #B4B4D7 */
-    --accent: 271 100% 35%; /* #6A00B8 Medium Indigo */
-    --accent-foreground: 240 67% 94%;
-    --destructive: 0 72.2% 50.6%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 271 100% 20%; /* #3C006B */
-    --input: 271 100% 22%; /* #440077 */
-    --ring: 271 76% 65%; /* Lighter Soft Violet for rings */
-
-    --chart-1: 271 76% 65%;
-    --chart-2: 271 100% 35%;
-    --chart-3: 271 80% 50%;
-    --chart-4: 240 67% 70%;
-    --chart-5: 271 50% 50%;
-
-    /* Dark Sidebar variables */
-    --sidebar-background: 271 100% 8%; /* Even Darker Indigo */
-    --sidebar-foreground: 240 67% 85%; /* Muted Light Lavender */
-    --sidebar-primary: 271 76% 65%;    /* Lighter Soft Violet */
-    --sidebar-primary-foreground: 0 0% 0%; /* Black */
-    --sidebar-accent: 271 100% 20%;    /* Dark Indigo */
-    --sidebar-accent-foreground: 240 67% 90%; /* Light Lavenderish */
-    --sidebar-border: 271 100% 12%;    /* Darkest Indigo */
-    --sidebar-ring: 271 76% 65%;       /* Lighter Soft Violet */
-  }
+  /* The .dark class can be used if you want to support light/dark toggle later,
+     but for now, these vars apply directly to :root making dark the default. */
 }
 
 @layer base {
@@ -87,8 +50,26 @@
   }
   body {
     @apply bg-background text-foreground;
+    font-family: var(--font-geist-sans);
   }
   html {
     scroll-behavior: smooth;
   }
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-primary; /* Make headings use primary color by default */
+  }
+}
+
+.starry-night {
+  background-color: hsl(var(--background));
+  background-image:
+    radial-gradient(1px 1px at 20px 30px, hsl(var(--foreground) / 0.6), transparent),
+    radial-gradient(1px 1px at 40px 70px, hsl(var(--foreground) / 0.5), transparent),
+    radial-gradient(1px 1px at 90px 20px, hsl(var(--foreground) / 0.4), transparent),
+    radial-gradient(2px 2px at 130px 80px, hsl(var(--foreground) / 0.3), transparent),
+    radial-gradient(1.5px 1.5px at 160px 120px, hsl(var(--foreground) / 0.2), transparent),
+    radial-gradient(1px 1px at 50px 150px, hsl(var(--foreground) / 0.5), transparent),
+    radial-gradient(1.5px 1.5px at 100px 180px, hsl(var(--foreground) / 0.4), transparent),
+    radial-gradient(2px 2px at 180px 140px, hsl(var(--foreground) / 0.3), transparent);
+  background-size: 200px 200px;
 }

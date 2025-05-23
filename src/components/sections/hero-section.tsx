@@ -1,53 +1,51 @@
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { ArrowRight, Download } from 'lucide-react';
+import { ArrowDown, FileText, Send, Linkedin, Github, Mail } from 'lucide-react';
 
 export default function HeroSection() {
   return (
-    <section id="hero" className="w-full py-20 md:py-32 lg:py-40 bg-gradient-to-br from-background to-secondary/30">
-      <div className="container mx-auto px-4 md:px-6 text-center">
+    <section id="hero" className="w-full min-h-screen flex flex-col justify-center items-center starry-night relative">
+      <div className="container mx-auto px-4 md:px-6 text-center z-10">
         <div className="max-w-3xl mx-auto">
-          <h1 className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
-            Welcome to <span className="text-primary">FolioForge</span>
+          <h1 className="text-5xl font-bold tracking-tight text-primary sm:text-6xl md:text-7xl lg:text-8xl">
+            Rohan Naik
           </h1>
-          <p className="mt-6 text-lg leading-8 text-muted-foreground sm:text-xl">
-            Craft, showcase, and refine your professional portfolio with AI-powered insights. Let your work shine and make a lasting impression.
+          <p className="mt-4 text-2xl font-medium text-foreground/90 sm:text-3xl">
+            Full Stack Developer
           </p>
-          <div className="mt-10 flex items-center justify-center gap-x-6">
-            <Button asChild size="lg" className="shadow-lg hover:shadow-primary/50 transition-shadow">
-              <Link href="#projects">
-                View My Work <ArrowRight className="ml-2 h-5 w-5" />
+          <p className="mt-6 text-lg leading-8 text-muted-foreground sm:text-xl max-w-xl mx-auto">
+            Crafting seamless digital experiences with modern technologies. I build innovative, user-focused solutions that solve real-world problems.
+          </p>
+          <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-x-6">
+            <Button asChild size="lg" variant="outline" className="border-primary text-primary hover:bg-primary/10 hover:text-primary shadow-lg hover:shadow-primary/30 transition-all duration-300 ease-in-out transform hover:scale-105">
+              <Link href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+                View Resume <FileText className="ml-2 h-5 w-5" />
               </Link>
             </Button>
-            <Button asChild variant="outline" size="lg" className="shadow-lg hover:shadow-accent/50 transition-shadow">
+            <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg hover:shadow-primary/50 transition-all duration-300 ease-in-out transform hover:scale-105">
               <Link href="#contact">
-                Get In Touch <MailIcon className="ml-2 h-5 w-5" />
+                Contact Me <Send className="ml-2 h-5 w-5" />
               </Link>
             </Button>
           </div>
+          <div className="mt-12 flex justify-center gap-6">
+            <Link href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" className="text-muted-foreground hover:text-primary transition-colors">
+              <Github className="h-7 w-7" />
+            </Link>
+            <Link href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" className="text-muted-foreground hover:text-primary transition-colors">
+              <Linkedin className="h-7 w-7" />
+            </Link>
+            <Link href="mailto:your.email@example.com" aria-label="Email Me" className="text-muted-foreground hover:text-primary transition-colors">
+              <Mail className="h-7 w-7" />
+            </Link>
+          </div>
         </div>
+      </div>
+      <div className="absolute bottom-10 left-1/2 -translate-x-1/2 z-10 hidden md:block">
+        <Link href="#about" aria-label="Scroll to About Me section">
+          <ArrowDown className="h-8 w-8 text-muted-foreground animate-bounce hover:text-primary" />
+        </Link>
       </div>
     </section>
   );
-}
-
-// Helper icon component (could be moved to a shared icons file)
-function MailIcon(props: React.SVGProps<SVGSVGElement>) {
-  return (
-    <svg
-      {...props}
-      xmlns="http://www.w3.org/2000/svg"
-      width="24"
-      height="24"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    >
-      <rect width="20" height="16" x="2" y="4" rx="2" />
-      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-    </svg>
-  )
 }

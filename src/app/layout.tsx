@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'FolioForge - Your Portfolio Perfected',
-  description: 'Create and refine your professional portfolio with FolioForge.',
+  title: 'Rohan Naik - Full Stack Developer',
+  description: 'Portfolio of Rohan Naik, a Full Stack Developer specializing in modern web technologies.',
 };
 
 export default function RootLayout({
