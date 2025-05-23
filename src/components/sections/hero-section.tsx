@@ -4,8 +4,29 @@ import { ArrowDown, FileText, Send, Linkedin, Github, Mail } from 'lucide-react'
 
 export default function HeroSection() {
   return (
-    <section id="hero" className="w-full min-h-screen flex flex-col justify-center items-center starry-night relative py-16 md:py-24 lg:py-32">
-      <div className="container mx-auto px-4 md:px-6 py-10 md:py-16 text-center z-10 border border-primary/30 shadow-[0_0_15px_3px_hsl(var(--primary)/0.4),_0_0_5px_1px_hsl(var(--accent)/0.4)] rounded-xl bg-background/50 backdrop-blur-sm">
+    <section 
+      id="hero" 
+      className="w-full min-h-screen flex flex-col justify-center items-center relative py-16 md:py-24 lg:py-32 overflow-hidden"
+    >
+      <video
+        autoPlay
+        loop
+        muted
+        playsInline
+        className="absolute inset-0 w-full h-full object-cover -z-10"
+        poster="https://placehold.co/1920x1080.png" // Optional: a poster image while video loads
+      >
+        {/* 
+          IMPORTANT: 
+          1. Create a 'videos' folder in your 'public' directory.
+          2. Place your video file (e.g., 'abstract_neon_tunnel.mp4') in 'public/videos/'.
+          3. If your video file is named differently, update the src path below.
+        */}
+        <source src="/videos/abstract_neon_tunnel.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+      
+      <div className="container mx-auto px-4 md:px-6 py-10 md:py-16 text-center relative z-10 border border-primary/30 shadow-[0_0_15px_3px_hsl(var(--primary)/0.4),_0_0_5px_1px_hsl(var(--accent)/0.4)] rounded-xl bg-background/50 backdrop-blur-sm">
         <div className="max-w-3xl mx-auto">
           <h1 className="text-5xl font-bold tracking-tight text-primary sm:text-6xl md:text-7xl lg:text-8xl">
             Abhijit Biswal
