@@ -73,3 +73,16 @@
     radial-gradient(2px 2px at 180px 140px, hsl(var(--foreground) / 0.3), transparent);
   background-size: 200px 200px;
 }
+
+@layer utilities {
+  @keyframes fade-in-slide-up {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

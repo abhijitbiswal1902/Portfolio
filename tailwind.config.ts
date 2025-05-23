@@ -77,11 +77,21 @@ export default {
   				to: {
   					height: '0'
   				}
-  			}
+  			},
+        'fade-in-slide-up': {
+          '0%': { opacity: '0', transform: 'translateY(20px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
   		},
   		animation: {
   			'accordion-down': 'accordion-down 0.2s ease-out',
-  			'accordion-up': 'accordion-up 0.2s ease-out'
+  			'accordion-up': 'accordion-up 0.2s ease-out',
+        'fade-in-slide-up': 'fade-in-slide-up 0.7s ease-out forwards',
+        'fade-in-slide-up-delay-200': 'fade-in-slide-up 0.7s ease-out 0.2s forwards',
+        'fade-in-slide-up-delay-400': 'fade-in-slide-up 0.7s ease-out 0.4s forwards',
+        'fade-in-slide-up-delay-600': 'fade-in-slide-up 0.7s ease-out 0.6s forwards',
+        'fade-in-slide-up-delay-800': 'fade-in-slide-up 0.7s ease-out 0.8s forwards',
+        'fade-in-slide-up-delay-1000': 'fade-in-slide-up 0.7s ease-out 1.0s forwards',
   		}
   	}
   },
