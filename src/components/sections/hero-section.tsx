@@ -4,8 +4,8 @@ import { ArrowDown, FileText, Send, Linkedin, Github, Mail } from 'lucide-react'
 
 export default function HeroSection() {
   return (
-    <section id="hero" className="w-full min-h-screen flex flex-col justify-center items-center starry-night relative">
-      <div className="container mx-auto px-4 md:px-6 text-center z-10">
+    <section id="hero" className="w-full min-h-screen flex flex-col justify-center items-center starry-night relative py-16 md:py-24 lg:py-32">
+      <div className="container mx-auto px-4 md:px-6 py-10 md:py-16 text-center z-10 border border-primary/30 shadow-[0_0_15px_3px_hsl(var(--primary)/0.4),_0_0_5px_1px_hsl(var(--accent)/0.4)] rounded-xl bg-background/50 backdrop-blur-sm">
         <div className="max-w-3xl mx-auto">
           <h1 className="text-5xl font-bold tracking-tight text-primary sm:text-6xl md:text-7xl lg:text-8xl">
             Abhijit Biswal

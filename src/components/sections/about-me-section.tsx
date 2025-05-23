@@ -1,12 +1,12 @@
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
-import { Send, FileText, BookOpen, Target } from 'lucide-react';
+import { Send, FileText } from 'lucide-react';
 import Link from 'next/link';
 
 export default function AboutMeSection() {
   return (
     <section id="about" className="w-full py-16 md:py-24 lg:py-32 bg-card">
-      <div className="container mx-auto px-4 md:px-6">
+      <div className="container mx-auto px-4 md:px-6 py-10 md:py-16 border border-primary/30 shadow-[0_0_15px_3px_hsl(var(--primary)/0.4),_0_0_5px_1px_hsl(var(--accent)/0.4)] rounded-xl">
         <div className="grid gap-12 md:grid-cols-3 items-start">
           <div className="md:col-span-1 flex flex-col items-center md:items-start">
             <div className="relative w-56 h-56 md:w-72 md:h-72 rounded-full overflow-hidden shadow-xl border-4 border-primary/50 mb-6">

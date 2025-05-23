@@ -26,7 +26,7 @@ const achievements: Achievement[] = [
     title: '1st Place, Web3.0 Competition',
     description: 'Secured first place in the Web3.0 competition for the "Community of Gamerz" project.',
     icon: <Award className="h-10 w-10 text-accent" />,
-    date: 'Undated', // Add date if known
+    date: 'Undated', 
   },
   {
     id: '3',
@@ -54,7 +54,7 @@ const achievements: Achievement[] = [
 export default function AchievementsSection() {
   return (
     <section id="achievements" className="w-full py-16 md:py-24 lg:py-32 bg-card">
-      <div className="container mx-auto px-4 md:px-6">
+      <div className="container mx-auto px-4 md:px-6 py-10 md:py-16 border border-primary/30 shadow-[0_0_15px_3px_hsl(var(--primary)/0.4),_0_0_5px_1px_hsl(var(--accent)/0.4)] rounded-xl">
         <div className="text-center mb-12 md:mb-16">
           <h2 className="text-3xl font-bold tracking-tight text-primary sm:text-4xl lg:text-5xl">Achievements & Participation</h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
