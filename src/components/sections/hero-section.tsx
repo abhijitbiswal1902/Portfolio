@@ -8,17 +8,17 @@ export default function HeroSection() {
       <div className="container mx-auto px-4 md:px-6 text-center z-10">
         <div className="max-w-3xl mx-auto">
           <h1 className="text-5xl font-bold tracking-tight text-primary sm:text-6xl md:text-7xl lg:text-8xl">
-            Rohan Naik
+            Abhijit Biswal
           </h1>
           <p className="mt-4 text-2xl font-medium text-foreground/90 sm:text-3xl">
             Full Stack Developer
           </p>
           <p className="mt-6 text-lg leading-8 text-muted-foreground sm:text-xl max-w-xl mx-auto">
-            Crafting seamless digital experiences with modern technologies. I build innovative, user-focused solutions that solve real-world problems.
+            Aspiring Full Stack Developer with a passion for building innovative solutions and leveraging technology to solve real-world problems. Experienced in AI/ML and blockchain technologies.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-x-6">
             <Button asChild size="lg" variant="outline" className="border-primary text-primary hover:bg-primary/10 hover:text-primary shadow-lg hover:shadow-primary/30 transition-all duration-300 ease-in-out transform hover:scale-105">
-              <Link href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+              <Link href="/Abhijit_Biswal_Resume.pdf" target="_blank" rel="noopener noreferrer">
                 View Resume <FileText className="ml-2 h-5 w-5" />
               </Link>
             </Button>
@@ -29,13 +29,13 @@ export default function HeroSection() {
             </Button>
           </div>
           <div className="mt-12 flex justify-center gap-6">
-            <Link href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" className="text-muted-foreground hover:text-primary transition-colors">
+            <Link href="https://github.com/abhijitbiswal1902" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" className="text-muted-foreground hover:text-primary transition-colors">
               <Github className="h-7 w-7" />
             </Link>
-            <Link href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" className="text-muted-foreground hover:text-primary transition-colors">
+            <Link href="https://linkedin.com/in/abhijit-biswal" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" className="text-muted-foreground hover:text-primary transition-colors">
               <Linkedin className="h-7 w-7" />
             </Link>
-            <Link href="mailto:your.email@example.com" aria-label="Email Me" className="text-muted-foreground hover:text-primary transition-colors">
+            <Link href="mailto:abhijitbiswal1902@gmail.com" aria-label="Email Me" className="text-muted-foreground hover:text-primary transition-colors">
               <Mail className="h-7 w-7" />
             </Link>
           </div>

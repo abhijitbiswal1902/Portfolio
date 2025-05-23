@@ -49,7 +49,7 @@ export default function ContactFormClient() {
   return (
     <Card className="w-full max-w-2xl mx-auto shadow-xl bg-card border-border/70">
       <CardHeader className="text-center">
-        <CardTitle className="text-3xl md:text-4xl text-primary">Contact Me</CardTitle>
+        <CardTitle className="text-3xl md:text-4xl text-primary">Contact Abhijit</CardTitle>
         <CardDescription className="text-muted-foreground text-lg">
           Have a project in mind or just want to say hi? Fill out the form below.
         </CardDescription>

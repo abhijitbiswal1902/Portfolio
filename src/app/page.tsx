@@ -14,14 +14,13 @@ export default function Home() {
       <Header />
       <main className="flex-grow">
         <HeroSection />
-        <div className="relative z-[5] bg-background"> {/* Container for subsequent sections */}
-          <AboutMeSection />
-          <TechStackSection />
-          <ProjectsSection />
-          <ExperienceSection />
-          <AchievementsSection />
-          <ContactFormSection />
-        </div>
+        {/* Ensure subsequent sections have a background that contrasts with starry-night or Hero if it bleeds */}
+        <AboutMeSection /> 
+        <TechStackSection />
+        <ProjectsSection />
+        <ExperienceSection />
+        <AchievementsSection />
+        <ContactFormSection />
       </main>
       <Footer />
     </div>

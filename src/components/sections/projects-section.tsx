@@ -3,32 +3,27 @@ import ProjectCard, { type Project } from './project-card';
 const projectsData: Project[] = [
   {
     id: '1',
-    title: 'E-commerce Platform',
-    description: 'A full-featured e-commerce platform with product listings, user authentication, cart functionality, and a Stripe integration for payments. Built with Next.js, Tailwind CSS, and Firebase.',
+    title: 'Community of Gamerz',
+    description: 'Developed a blockchain-powered platform for gamers to transparently showcase skills and achievements, aiding E-Sports recruitment. Engineered Ethereum-based smart contracts in Solidity to ensure security, authenticity, and decentralization of player credentials. Built an interactive UI with React.js and Tailwind CSS, leveraging Hardhat and Ether.js for streamlined blockchain development and testing.',
     imageUrl: 'https://placehold.co/600x400.png',
-    dataAiHint: 'online store shopping',
-    liveUrl: '#',
-    codeUrl: '#',
-    tags: ['Next.js', 'React', 'Tailwind CSS', 'Firebase', 'Stripe'],
+    dataAiHint: 'blockchain gaming esports',
+    tags: ['Solidity', 'React.js', 'Tailwind CSS', 'Hardhat', 'Ether.js', 'Blockchain'],
   },
   {
     id: '2',
-    title: 'AI Powered Content Summarizer',
-    description: 'A web application that uses AI (Gemini API) to summarize long articles or text inputs. Features a clean interface and options for summary length.',
+    title: 'Instant Arogya',
+    description: 'Built a progressive quick-commerce platform for fast and reliable medicine delivery with real-time inventory tracking, scheduling of lab tests, and remote ambulance requesting service. Integrated Geo-location API for pharmacy tracking and Razorpay payment gateway for secure digital transactions. Implemented an emergency ambulance service feature, enabling instant medical assistance requests.',
     imageUrl: 'https://placehold.co/600x400.png',
-    dataAiHint: 'artificial intelligence text',
-    liveUrl: '#',
-    codeUrl: '#',
-    tags: ['React', 'Genkit', 'Gemini API', 'Node.js', 'ShadCN UI'],
+    dataAiHint: 'healthcare ecommerce medicine',
+    tags: ['React.js', 'Node.js', 'Tailwind CSS', 'MongoDB', 'Geo-location API', 'Razorpay'],
   },
   {
     id: '3',
-    title: 'Real-time Collaborative Whiteboard',
-    description: 'A collaborative whiteboard application allowing multiple users to draw and share ideas in real-time. Implemented using WebSockets and React.',
+    title: 'FleetSync (Development Underway)',
+    description: 'Designed a fleet management system to optimize resource utilization, reduce costs, and enable real-time vehicle tracking. Developed an interactive dashboard using GoMaps API for precise navigation and route planning. Automated deployment with CI/CD pipelines via Jenkins and GitHub Actions, improving system reliability. Leveraged AWS, Docker, and SQL for enhanced scalability, security, and efficiency in fleet operations.',
     imageUrl: 'https://placehold.co/600x400.png',
-    dataAiHint: 'collaboration tool drawing',
-    liveUrl: '#',
-    tags: ['React', 'WebSockets', 'Node.js', 'Canvas API'],
+    dataAiHint: 'fleet management logistics',
+    tags: ['React.js', 'Node.js', 'Tailwind CSS', 'MongoDB', 'AWS', 'Docker', 'SQL', 'GitHub Actions', 'CI/CD'],
   },
 ];
 
@@ -39,7 +34,7 @@ export default function ProjectsSection() {
         <div className="text-center mb-12 md:mb-16">
           <h2 className="text-3xl font-bold tracking-tight text-primary sm:text-4xl lg:text-5xl">Projects</h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            Here are some of the projects I&apos;ve worked on, showcasing my skills and passion for development.
+            A selection of projects I've developed, showcasing my skills in various technologies.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">

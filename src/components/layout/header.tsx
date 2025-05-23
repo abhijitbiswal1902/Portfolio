@@ -1,7 +1,7 @@
 
 "use client";
 import Link from 'next/link';
-import { User, Code, Briefcase, Award, MessageSquare, Menu, GitMerge, Star } from 'lucide-react';
+import { User, Code, Briefcase, Award, MessageSquare, Menu, GitMerge } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { useState, useEffect } from 'react';
@@ -29,10 +29,10 @@ export default function Header() {
   if (!isMounted) {
     // Optional: return a placeholder or null to avoid SSR mismatch for Sheet
     return (
-      <header className="bg-background/80 backdrop-blur-sm">
+      <header className="bg-background/80 backdrop-blur-sm sticky top-0 z-50">
         <div className="container flex h-16 max-w-screen-2xl items-center justify-between px-4 md:px-6">
           <Link href="/" className="text-xl font-bold text-primary transition-colors hover:text-accent">
-            Rohan Naik
+            Abhijit Biswal
           </Link>
           <div className="md:hidden">
             <Button variant="outline" size="icon" aria-label="Toggle navigation menu">
@@ -45,10 +45,10 @@ export default function Header() {
   }
 
   return (
-    <header className="bg-background/80 backdrop-blur-sm">
+    <header className="bg-background/80 backdrop-blur-sm sticky top-0 z-50">
       <div className="container flex h-16 max-w-screen-2xl items-center justify-between px-4 md:px-6">
         <Link href="/" className="text-xl font-bold text-primary transition-colors hover:text-accent">
-          Rohan Naik
+          Abhijit Biswal
         </Link>
         
         <nav className="hidden md:flex gap-6 items-center">
@@ -73,7 +73,7 @@ export default function Header() {
             <SheetContent side="right" className="bg-card border-border">
               <div className="p-4">
                 <Link href="/" className="mb-6 block text-xl font-bold text-primary" onClick={closeSheet}>
-                   Rohan Naik
+                   Abhijit Biswal
                 </Link>
                 <nav className="flex flex-col gap-4">
                   {navLinks.map((link) => (

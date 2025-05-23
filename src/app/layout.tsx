@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Rohan Naik - Full Stack Developer',
-  description: 'Portfolio of Rohan Naik, a Full Stack Developer specializing in modern web technologies.',
+  title: 'Abhijit Biswal - Full Stack Developer',
+  description: 'Portfolio of Abhijit Biswal, a Full Stack Developer specializing in modern web technologies and AI/ML.',
 };
 
 export default function RootLayout({
