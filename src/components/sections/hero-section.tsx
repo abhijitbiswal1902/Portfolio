@@ -22,7 +22,7 @@ export default function HeroSection() {
   return (
     <section 
       id="hero" 
-      className="w-full min-h-screen flex flex-col justify-center items-center relative py-16 md:py-24 lg:py-32 overflow-hidden"
+      className="w-full min-h-screen flex flex-col justify-center items-center relative py-16 md:py-24 lg:py-32 overflow-hidden starry-night"
     >
       <video
         autoPlay
