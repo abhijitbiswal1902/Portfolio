@@ -1,3 +1,4 @@
+
 import ProjectCard, { type Project } from './project-card';
 
 const projectsData: Project[] = [
@@ -24,6 +25,22 @@ const projectsData: Project[] = [
     imageUrl: 'https://placehold.co/600x400.png',
     dataAiHint: 'fleet management logistics',
     tags: ['React.js', 'Node.js', 'Tailwind CSS', 'MongoDB', 'AWS', 'Docker', 'SQL', 'GitHub Actions', 'CI/CD'],
+  },
+  {
+    id: '4', // New unique ID
+    title: 'Instant Arogya',
+    description: 'Built a progressive quick-commerce platform for fast and reliable medicine delivery with real-time inventory tracking, scheduling of lab tests, and remote ambulance requesting service. Integrated Geo-location API for pharmacy tracking and Razorpay payment gateway for secure digital transactions. Implemented an emergency ambulance service feature, enabling instant medical assistance requests.',
+    imageUrl: 'https://placehold.co/600x400.png',
+    dataAiHint: 'healthcare ecommerce medicine',
+    tags: ['React.js', 'Node.js', 'Tailwind CSS', 'MongoDB', 'Geo-location API', 'Razorpay'],
+  },
+  {
+    id: '5', // New unique ID
+    title: 'Instant Arogya',
+    description: 'Built a progressive quick-commerce platform for fast and reliable medicine delivery with real-time inventory tracking, scheduling of lab tests, and remote ambulance requesting service. Integrated Geo-location API for pharmacy tracking and Razorpay payment gateway for secure digital transactions. Implemented an emergency ambulance service feature, enabling instant medical assistance requests.',
+    imageUrl: 'https://placehold.co/600x400.png',
+    dataAiHint: 'healthcare ecommerce medicine',
+    tags: ['React.js', 'Node.js', 'Tailwind CSS', 'MongoDB', 'Geo-location API', 'Razorpay'],
   },
 ];
 
