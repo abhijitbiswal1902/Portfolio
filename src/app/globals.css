@@ -38,6 +38,8 @@
     --chart-3: 220 80% 60%;
     --chart-4: 200 70% 50%;
     --chart-5: 250 70% 60%;
+
+    --neon-orange: 28 100% 55%; /* Added for rotating orange border */
   }
 
   /* The .dark class can be used if you want to support light/dark toggle later,
@@ -95,5 +97,44 @@
       opacity: 1;
       transform: translateY(0);
     }
+  }
+
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  .rotating-neon-orange-corners {
+    position: relative;
+    border-radius: 0.75rem; /* Corresponds to rounded-xl */
+    overflow: hidden;
+    /* padding: 2px; /* Adjust for border thickness, applied via p-1 on element */
+  }
+
+  .rotating-neon-orange-corners::before {
+    content: '';
+    position: absolute;
+    z-index: -1; /* Ensure it's behind the content */
+    inset: 0;
+    border-radius: inherit;
+    /* The padding of the parent acts as border thickness, so margin makes the pseudo-element fill it */
+    /* If parent has p-1 (4px), then margin: -4px (or slightly less if border is inside padding) */
+    /* For a 2px border with parent p-1 (4px total padding), this should be fine */
+    margin: -2px; /* Adjust this if border thickness from parent padding changes */
+    background: conic-gradient(
+      from 0deg,
+      transparent 0%, /* Start of first gap */
+      transparent 20%, /* End of first gap */
+      hsl(var(--neon-orange)) 20%, /* Start of first orange segment */
+      hsl(var(--neon-orange)) 35%, /* End of first orange segment */
+      transparent 35%, /* Start of second gap */
+      transparent 70%, /* End of second gap */
+      hsl(var(--neon-orange)) 70%, /* Start of second orange segment */
+      hsl(var(--neon-orange)) 85%, /* End of second orange segment */
+      transparent 85%, /* Start of final gap */
+      transparent 100% /* End of final gap */
+    );
+    animation: spin 4s linear infinite;
   }
 }
