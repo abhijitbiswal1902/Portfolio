@@ -107,21 +107,8 @@
 
   .rotating-neon-orange-corners {
     position: relative;
-    border-radius: 0.75rem; /* Corresponds to rounded-xl */
-    overflow: hidden;
-    /* padding: 2px; /* Adjust for border thickness, applied via p-1 on element */
-  }
-
-  .rotating-neon-orange-corners::before {
-    content: '';
-    position: absolute;
-    z-index: -1; /* Ensure it's behind the content */
-    inset: 0;
-    border-radius: inherit;
-    /* The padding of the parent acts as border thickness, so margin makes the pseudo-element fill it */
-    /* If parent has p-1 (4px), then margin: -4px (or slightly less if border is inside padding) */
-    /* For a 2px border with parent p-1 (4px total padding), this should be fine */
-    margin: -2px; /* Adjust this if border thickness from parent padding changes */
+    /* rounded-xl (0.75rem) and p-0.5 (2px) are applied via Tailwind classes */
+    /* overflow: hidden is applied via Tailwind classes */
     background: conic-gradient(
       from 0deg,
       transparent 0%, /* Start of first gap */
@@ -137,4 +124,6 @@
     );
     animation: spin 4s linear infinite;
   }
+
+  /* Removed .rotating-neon-orange-corners::before as it's no longer used for this effect */
 }
