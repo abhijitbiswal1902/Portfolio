@@ -15,36 +15,36 @@ const allProjectsData: FeatureProject[] = [
     id: '1',
     title: 'Community of Gamerz',
     shortDescription: 'Blockchain-powered platform for transparent gamer skill showcasing and E-Sports recruitment.',
-    imageUrl: 'https://placehold.co/600x375.png', // Original, will be replaced
+    imageUrl: 'https://placehold.co/600x375.png', 
     dataAiHint: 'blockchain gaming esports',
   },
   {
     id: '2',
     title: 'Instant Arogya',
     shortDescription: 'Quick-commerce for medicine delivery, lab tests, and emergency ambulance services.',
-    imageUrl: 'https://placehold.co/600x375.png', // Original, will be replaced
+    imageUrl: 'https://placehold.co/600x375.png', 
     dataAiHint: 'healthcare ecommerce medicine',
   },
   {
     id: '3',
     title: 'FleetSync System',
     shortDescription: 'Fleet management for resource optimization, cost reduction, and real-time vehicle tracking.',
-    imageUrl: 'https://placehold.co/600x375.png', // Original, will be replaced
+    imageUrl: 'https://placehold.co/600x375.png', 
     dataAiHint: 'fleet management logistics',
   },
   {
     id: '4',
     title: 'AI-Powered Chatbot',
     shortDescription: 'Developed an AI chatbot using LLMs (Ollama) and FastAPI for enhanced user interaction and support.',
-    imageUrl: 'https://placehold.co/600x375.png', // Original, will be replaced
+    imageUrl: 'https://placehold.co/600x375.png', 
     dataAiHint: 'ai chatbot llm',
   },
-  { // First duplicate of Instant Arogya for the 5th slot
+  { 
     id: '5',
-    title: 'Instant Arogya (Support)', // Slightly changed title for differentiation if needed
-    shortDescription: 'Ensuring quick access to medical essentials and emergency response coordination.',
-    imageUrl: 'https://placehold.co/600x375.png', // Original, will be replaced
-    dataAiHint: 'medical delivery support',
+    title: 'Community of Gamerz', // Changed from "Instant Arogya (Support)"
+    shortDescription: 'Blockchain-powered platform for transparent gamer skill showcasing and E-Sports recruitment.', // Changed
+    imageUrl: 'https://placehold.co/600x375.png', 
+    dataAiHint: 'blockchain gaming esports', // Changed
   },
   // Add more projects here if needed, but only first 5 will be used by current layout.
   // { 
