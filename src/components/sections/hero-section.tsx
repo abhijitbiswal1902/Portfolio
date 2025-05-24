@@ -6,7 +6,7 @@ import React from 'react';
 
 export default function HeroSection() {
   const headingText = "Abhijit Biswal";
-  const subheadingText = "Full Stack Developer";
+  const subheadingText = "Full Stack | AIML | Blockchain";
 
   const renderHighlightedText = (text: string) => {
     return text.split(' ').map((word, index, arr) => (
@@ -36,7 +36,7 @@ export default function HeroSection() {
         Your browser does not support the video tag.
       </video>
       
-      <div className="container mx-auto px-4 md:px-6 py-10 md:py-16 rounded-xl bg-background/60 backdrop-blur-md text-center relative z-10 h-full flex flex-col justify-center items-center border border-primary/20 shadow-[0px_-3px_20px_0px_hsl(var(--accent)/0.7),_0px_0px_30px_0px_hsl(var(--primary)/0.4),_5px_5px_20px_-5px_hsl(35_100%_55%/0.6)]">
+      <div className="container mx-auto px-4 md:px-6 py-10 md:py-16 rounded-xl bg-background/60 backdrop-blur-md text-center relative z-10 h-full flex flex-col justify-center items-center border border-border/50 shadow-[0px_0px_15px_2px_hsl(var(--accent)/0.7),_0px_0px_30px_5px_hsl(var(--primary)/0.4),_5px_5px_20px_-5px_hsl(var(--accent)/0.2)]">
         <div className="max-w-3xl mx-auto">
           <h1 className="text-5xl font-bold tracking-tight text-primary sm:text-6xl md:text-7xl lg:text-8xl opacity-0 animate-fade-in-slide-up">
             {renderHighlightedText(headingText)}
