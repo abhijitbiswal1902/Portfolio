@@ -29,13 +29,13 @@ export default function AboutMeSection() {
 
           <div className="md:col-span-2 space-y-6 text-center md:text-left">
             <h2 className="text-3xl font-bold tracking-tight text-primary sm:text-4xl">About Me</h2>
-            <p className="text-muted-foreground leading-relaxed text-lg">
+            <p className="text-muted-foreground leading-relaxed text-lg transition-all duration-300 ease-in-out transform hover:scale-105 hover:text-accent">
               I am a driven and enthusiastic B.Tech Computer Science student at Dayananda Sagar College of Engineering, with a strong foundation in full-stack development, AI/ML, and blockchain technologies. I am passionate about creating innovative and impactful solutions that leverage cutting-edge technology.
             </p>
-            <p className="text-muted-foreground leading-relaxed text-lg">
+            <p className="text-muted-foreground leading-relaxed text-lg transition-all duration-300 ease-in-out transform hover:scale-105 hover:text-accent">
               My experience includes developing AI-powered chatbots, building interactive web frontends, optimizing backend systems, and engineering secure blockchain applications. I thrive in collaborative environments and am always eager to learn and tackle new challenges to contribute to meaningful projects.
             </p>
-            <p className="text-muted-foreground leading-relaxed text-lg">
+            <p className="text-muted-foreground leading-relaxed text-lg transition-all duration-300 ease-in-out transform hover:scale-105 hover:text-accent">
               I am actively seeking opportunities to apply my skills in real-world scenarios and contribute to the advancement of technology.
             </p>
             
