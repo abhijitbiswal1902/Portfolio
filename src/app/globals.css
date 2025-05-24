@@ -38,8 +38,6 @@
     --chart-3: 220 80% 60%;
     --chart-4: 200 70% 50%;
     --chart-5: 250 70% 60%;
-
-    --neon-orange: 28 100% 55%; /* Added for rotating orange border */
   }
 
   /* The .dark class can be used if you want to support light/dark toggle later,
@@ -98,32 +96,4 @@
       transform: translateY(0);
     }
   }
-
-  @keyframes spin {
-    to {
-      transform: rotate(360deg);
-    }
-  }
-
-  .rotating-neon-orange-corners {
-    position: relative;
-    /* rounded-xl (0.75rem) and p-0.5 (2px) are applied via Tailwind classes */
-    /* overflow: hidden is applied via Tailwind classes */
-    background: conic-gradient(
-      from 0deg,
-      transparent 0%, /* Start of first gap */
-      transparent 20%, /* End of first gap */
-      hsl(var(--neon-orange)) 20%, /* Start of first orange segment */
-      hsl(var(--neon-orange)) 35%, /* End of first orange segment */
-      transparent 35%, /* Start of second gap */
-      transparent 70%, /* End of second gap */
-      hsl(var(--neon-orange)) 70%, /* Start of second orange segment */
-      hsl(var(--neon-orange)) 85%, /* End of second orange segment */
-      transparent 85%, /* Start of final gap */
-      transparent 100% /* End of final gap */
-    );
-    animation: spin 4s linear infinite;
-  }
-
-  /* Removed .rotating-neon-orange-corners::before as it's no longer used for this effect */
 }
