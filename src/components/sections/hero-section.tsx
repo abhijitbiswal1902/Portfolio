@@ -1,8 +1,24 @@
+
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { ArrowDown, FileText, Send, Linkedin, Github, Mail } from 'lucide-react';
+import React from 'react'; // Added React for React.Fragment
 
 export default function HeroSection() {
+  const headingText = "Abhijit Biswal";
+  const subheadingText = "Full Stack Developer";
+
+  const renderHighlightedText = (text: string) => {
+    return text.split(' ').map((word, index, arr) => (
+      <React.Fragment key={`${word}-${index}`}>
+        <span className="inline-block hover:text-accent transition-colors duration-200 ease-in-out cursor-default">
+          {word}
+        </span>
+        {index < arr.length - 1 ? ' ' : ''}
+      </React.Fragment>
+    ));
+  };
+
   return (
     <section 
       id="hero" 
@@ -29,10 +45,10 @@ export default function HeroSection() {
       <div className="container mx-auto px-4 md:px-6 py-10 md:py-16 text-center relative z-10 border border-primary/30 shadow-[0_0_15px_3px_hsl(var(--primary)/0.4),_0_0_5px_1px_hsl(var(--accent)/0.4)] rounded-xl bg-background/50 backdrop-blur-sm">
         <div className="max-w-3xl mx-auto">
           <h1 className="text-5xl font-bold tracking-tight text-primary sm:text-6xl md:text-7xl lg:text-8xl opacity-0 animate-fade-in-slide-up">
-            Abhijit Biswal
+            {renderHighlightedText(headingText)}
           </h1>
           <p className="mt-4 text-2xl font-medium text-foreground/90 sm:text-3xl opacity-0 animate-fade-in-slide-up-delay-200">
-            Full Stack Developer
+            {renderHighlightedText(subheadingText)}
           </p>
           <p className="mt-6 text-lg leading-8 text-muted-foreground sm:text-xl max-w-xl mx-auto opacity-0 animate-fade-in-slide-up-delay-400">
             Aspiring Full Stack Developer with a passion for building innovative solutions and leveraging technology to solve real-world problems. Experienced in AI/ML and blockchain technologies.
