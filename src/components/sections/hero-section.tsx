@@ -6,7 +6,7 @@ import React from 'react';
 
 export default function HeroSection() {
   const headingText = "Abhijit Biswal";
-  const subheadingText = "Full Stack | AIML | Blockchain";
+  const subheadingText = "FullStack | AIML | Blockchain";
 
   const renderHighlightedText = (text: string) => {
     return text.split(' ').map((word, index, arr) => (
@@ -32,7 +32,7 @@ export default function HeroSection() {
         className="absolute inset-0 w-full h-full object-cover -z-10"
         poster="https://placehold.co/1920x1080.png" 
       >
-        <source src="/videos/abstract_neon_tunnel.mp4" type="video/mp4" />
+        <source src="/videos/herosection.mp4" type="video/mp4" />
         Your browser does not support the video tag.
       </video>
       
@@ -49,13 +49,13 @@ export default function HeroSection() {
           </p>
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-x-6 opacity-0 animate-fade-in-slide-up-delay-600">
             <Button asChild size="lg" variant="outline" className="border-primary text-primary hover:bg-primary/10 hover:text-primary shadow-lg hover:shadow-primary/30 transition-all duration-300 ease-in-out transform hover:scale-105">
-              <Link href="/Abhijit_Biswal_Resume.pdf" target="_blank" rel="noopener noreferrer">
+              <Link href="/resume.pdf" target="_blank" rel="noopener noreferrer">
                 View Resume <FileText className="ml-2 h-5 w-5" />
               </Link>
             </Button>
             <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg hover:shadow-primary/50 transition-all duration-300 ease-in-out transform hover:scale-105">
               <Link href="#contact">
-                Contact Me <Send className="ml-2 h-5 w-5" />
+                Contact Me <Send href="mailto:abhijitbiswal1902@gmail.com"  className="ml-2 h-5 w-5" />
               </Link>
             </Button>
           </div>

@@ -17,13 +17,13 @@ const allProjectsData: FeatureProject[] = [
     id: '1',
     title: 'Ollama Chatbot V2',
     shortDescription: 'Allow users to upload pdf and excel files to extract data and process custom queries.', // Changed from 'Blockchain-powered platform for transparent gamer skill showcasing and E-Sports recruitment.'
-    imageUrl: 'https://placehold.co/600x375.png', 
+    imageUrl: '/images/ollama.avif', 
     codeUrl: 'https://github.com/abhijitbiswal1902/ollamaChatBot3', // Example GitHub URL // Changed
     dataAiHint: 'blockchain gaming esports', // Changed
   },
   {
     id: '2',
-    title: 'Instant Arogya (Support)',
+    title: 'Instant Arogya ',
     shortDescription: 'Quick-commerce for medicine delivery, lab tests, and emergency ambulance services.',
     imageUrl: 'https://placehold.co/600x375.png', 
     codeUrl: 'https://github.com/abhijitbiswal1902/Instant_Arogya', // Example GitHub URL // Changed
@@ -87,11 +87,11 @@ const imageAspectRatios = [
 
 // Define placeholder URLs for each panel based on aspect ratio
 const placeholderUrls = [
-  'https://placehold.co/400x600.png', // Project 1
-  'https://placehold.co/400x300.png', // Project 2
-  'https://placehold.co/400x300.png', // Project 3
-  'https://placehold.co/400x300.png', // Project 4
-  'https://placehold.co/400x300.png', // Project 5
+  '/images/ollama2.png', // Project 1
+  '/images/arogya.webp', // Project 2
+  '/images/fleet.webp', // Project 3
+  '/images/aichatbot.jpg', // Project 4
+  '/images/cog.png', // Project 5
 ];
 
 

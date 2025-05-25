@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { Send, FileText } from 'lucide-react';
+import dp from "../images/dp.jpg"
 // import './about-me-section.css'; // Assuming you'll put the CSS here or in globals.css
 import Link from 'next/link';
 
@@ -12,7 +13,7 @@ export default function AboutMeSection() {
           <div className="md:col-span-1 flex flex-col items-center md:items-start">
             <div className="relative w-56 h-56 md:w-72 md:h-72 rounded-full overflow-hidden shadow-xl border-4 border-primary/50 mb-6">
               <Image
-                src="https://placehold.co/400x400.png"
+                src="/images/dp.jpg"
                 alt="Abhijit Biswal"
                 layout="fill"
                 objectFit="cover"
@@ -24,14 +25,14 @@ export default function AboutMeSection() {
               <h3 className="text-2xl font-semibold text-primary mb-2">Education</h3>
               <p className="text-muted-foreground text-lg font-medium">Dayananda Sagar College of Engineering, Bangalore</p>
               <p className="text-muted-foreground">B.Tech in Computer Science Engineering (Expected 2026)</p>
-              <p className="text-muted-foreground">CGPA: 8.82/10</p>
+              <p className="text-muted-foreground">CGPA: 8.79/10</p>
             </div>
           </div>
 
           <div className="md:col-span-2 space-y-6 text-center md:text-left">
             <h2 className="text-3xl font-bold tracking-tight text-primary sm:text-4xl">About Me</h2>
             <p className="text-muted-foreground leading-relaxed text-lg hover:text-primary transition-colors">
-              I am a driven and enthusiastic B.Tech Computer Science student at Dayananda Sagar College of Engineering, with a strong foundation in full-stack development, AI/ML, and blockchain technologies. I am passionate about creating innovative and impactful solutions that leverage cutting-edge technology.
+              I am a driven and enthusiastic B.E. Computer Science student at Dayananda Sagar College of Engineering, with a strong foundation in full-stack development, AI/ML, and blockchain technologies. I am passionate about creating innovative and impactful solutions that leverage cutting-edge technology.
             </p>
             <p className="text-muted-foreground leading-relaxed text-lg hover:text-primary transition-colors">
               My experience includes developing AI-powered chatbots, building interactive web frontends, optimizing backend systems, and engineering secure blockchain applications. I thrive in collaborative environments and am always eager to learn and tackle new challenges to contribute to meaningful projects.

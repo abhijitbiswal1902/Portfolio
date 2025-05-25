@@ -21,6 +21,7 @@ const experiences: ExperienceItem[] = [
       'Built an interactive frontend in React.js for a seamless user experience.',
       'Optimized backend communication by integrating FastAPI with the Ollama model, improving data processing efficiency by 35%.',
       'Enhanced chatbot storage and retrieval with a custom database, reducing query response time by 50%.',
+      'Achieved 95% accuracy parsing PDF/Excel files using LangChain and Vector Embeddings.',
     ],
     logo: 'https://placehold.co/40x40.png', 
     // data-ai-hint for logo: "research organization logo" // This hint should be on an Image component if used
