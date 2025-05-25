@@ -56,9 +56,9 @@ export default function Header() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-foreground/80 transition-colors hover:text-accent"
+              className="px-4 py-2 text-base font-medium text-foreground/90 transition-colors hover:text-primary rounded-lg border border-transparent hover:border-primary bg-neon-blue"
             >
-              {link.label}
+              {link.label}{' '}
             </Link>
           ))}
         </nav>

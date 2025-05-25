@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { Send, FileText } from 'lucide-react';
+// import './about-me-section.css'; // Assuming you'll put the CSS here or in globals.css
 import Link from 'next/link';
 
 export default function AboutMeSection() {
@@ -29,28 +30,15 @@ export default function AboutMeSection() {
 
           <div className="md:col-span-2 space-y-6 text-center md:text-left">
             <h2 className="text-3xl font-bold tracking-tight text-primary sm:text-4xl">About Me</h2>
-            <p className="text-muted-foreground leading-relaxed text-lg transition-all duration-300 ease-in-out transform hover:scale-105 hover:text-accent">
+            <p className="text-muted-foreground leading-relaxed text-lg hover:text-primary transition-colors">
               I am a driven and enthusiastic B.Tech Computer Science student at Dayananda Sagar College of Engineering, with a strong foundation in full-stack development, AI/ML, and blockchain technologies. I am passionate about creating innovative and impactful solutions that leverage cutting-edge technology.
             </p>
-            <p className="text-muted-foreground leading-relaxed text-lg transition-all duration-300 ease-in-out transform hover:scale-105 hover:text-accent">
+            <p className="text-muted-foreground leading-relaxed text-lg hover:text-primary transition-colors">
               My experience includes developing AI-powered chatbots, building interactive web frontends, optimizing backend systems, and engineering secure blockchain applications. I thrive in collaborative environments and am always eager to learn and tackle new challenges to contribute to meaningful projects.
             </p>
-            <p className="text-muted-foreground leading-relaxed text-lg transition-all duration-300 ease-in-out transform hover:scale-105 hover:text-accent">
+            <p className="text-muted-foreground leading-relaxed text-lg hover:text-primary transition-colors">
               I am actively seeking opportunities to apply my skills in real-world scenarios and contribute to the advancement of technology.
             </p>
-            
-            <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center md:justify-start">
-              <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-md hover:shadow-primary/40 transition-shadow">
-                <Link href="#contact">
-                  Get In Touch <Send className="ml-2 h-4 w-4" />
-                </Link>
-              </Button>
-              <Button asChild variant="outline" size="lg" className="border-primary text-primary hover:bg-primary/10 hover:text-primary shadow-md hover:shadow-primary/20 transition-shadow">
-                <Link href="/Abhijit_Biswal_Resume.pdf" target="_blank" download>
-                  Download CV <FileText className="ml-2 h-4 w-4" />
-                </Link>
-              </Button>
-            </div>
           </div>
         </div>
       </div>

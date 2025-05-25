@@ -44,8 +44,8 @@ const achievements: Achievement[] = [
   },
    {
     id: '5',
-    title: 'Marketing Lead, OSCODE DSCE Chapter',
-    description: 'Serving as the Marketing Lead for the OSCODE DSCE chapter.',
+    title: 'Co-lead, OSCODE DSCE Chapter',
+    description: 'Serving as the Co-lead for the OSCODE DSCE chapter.',
     icon: <UserCheck className="h-10 w-10 text-accent" />,
     date: '2023 - 2026',
   },

@@ -49,8 +49,16 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground;
     font-family: var(--font-geist-sans);
+  }
+  html, body {
+    min-height: 100vh;
+    @apply starry-night; /* Apply starry night background to whole page */
+    @apply text-foreground;
+  }
+  html {
+    /* Allow some space above anchored elements when navigating */
+    scroll-padding-top: 80px; 
   }
   html {
     scroll-behavior: smooth;
@@ -61,27 +69,35 @@
 }
 
 @keyframes animate-starry-night {
-  from {
-    background-position: 0 0;
+ from {
+ background-position: 0 0;
   }
-  to {
-    background-position: -200px -200px; /* Corresponds to background-size */
+ to {
+ background-position: -200px -200px; /* Corresponds to background-size */
   }
 }
 
 .starry-night {
-  background-color: hsl(var(--background));
   background-image:
-    radial-gradient(1px 1px at 20px 30px, hsl(var(--foreground) / 0.6), transparent),
-    radial-gradient(1px 1px at 40px 70px, hsl(var(--foreground) / 0.5), transparent),
-    radial-gradient(1px 1px at 90px 20px, hsl(var(--foreground) / 0.4), transparent),
-    radial-gradient(2px 2px at 130px 80px, hsl(var(--foreground) / 0.3), transparent),
-    radial-gradient(1.5px 1.5px at 160px 120px, hsl(var(--foreground) / 0.2), transparent),
-    radial-gradient(1px 1px at 50px 150px, hsl(var(--foreground) / 0.5), transparent),
-    radial-gradient(1.5px 1.5px at 100px 180px, hsl(var(--foreground) / 0.4), transparent),
-    radial-gradient(2px 2px at 180px 140px, hsl(var(--foreground) / 0.3), transparent);
+    radial-gradient(1px 1px at 20px 30px, hsl(var(--foreground) / 1), transparent),
+    radial-gradient(1px 1px at 40px 70px, hsl(var(--foreground) / 0.9), transparent),
+    radial-gradient(1px 1px at 90px 20px, hsl(var(--foreground) / 0.8), transparent),
+    radial-gradient(2px 2px at 130px 80px, hsl(var(--foreground) / 0.7), transparent),
+    radial-gradient(1.5px 1.5px at 160px 120px, hsl(var(--foreground) / 0.6), transparent),
+    radial-gradient(1px 1px at 50px 150px, hsl(var(--foreground) / 0.9), transparent),
+    radial-gradient(1.5px 1.5px at 100px 180px, hsl(var(--foreground) / 0.8), transparent),
+    radial-gradient(2px 2px at 180px 140px, hsl(var(--foreground) / 0.7), transparent);
   background-size: 200px 200px;
-  animation: animate-starry-night 30s linear infinite; /* Adjust duration for speed */
+  animation: animate-starry-night 60s linear infinite; /* Adjust duration for speed */
+  background-color: hsl(var(--background));
+  background-attachment: fixed;
+}
+
+/* Style for the active navigation link */
+.nav-link-active {
+  @apply text-accent font-semibold; /* Change text color and weight for active link */
+  border-bottom: 2px solid hsl(var(--accent)); /* Add an underline */
+  padding-bottom: 2px; /* Space between text and underline */
 }
 
 

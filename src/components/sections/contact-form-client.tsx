@@ -58,7 +58,7 @@ export default function ContactFormClient() {
         <form ref={formRef} action={formAction} className="space-y-6">
           <div className="space-y-2">
             <Label htmlFor="name" className="text-card-foreground/80">Your Name</Label>
-            <Input id="name" name="name" placeholder="e.g. Jane Doe" required className="bg-input border-border/50 focus:border-primary focus:ring-primary" />
+            <Input id="name" name="name" placeholder="Eg. Shah Rukh Khan" required className="bg-input border-border/50 focus:border-primary focus:ring-primary" />
             {state?.errors?.name && <p className="text-sm text-destructive mt-1">{state.errors.name[0]}</p>}
           </div>
           <div className="space-y-2">

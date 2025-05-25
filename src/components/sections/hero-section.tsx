@@ -63,7 +63,7 @@ export default function HeroSection() {
             <Link href="https://github.com/abhijitbiswal1902" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" className="text-muted-foreground hover:text-primary transition-colors">
               <Github className="h-7 w-7" />
             </Link>
-            <Link href="https://linkedin.com/in/abhijit-biswal" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" className="text-muted-foreground hover:text-primary transition-colors">
+            <Link href="https://www.linkedin.com/in/abhijit-biswal-b8559025b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" className="text-muted-foreground hover:text-primary transition-colors">
               <Linkedin className="h-7 w-7" />
             </Link>
             <Link href="mailto:abhijitbiswal1902@gmail.com" aria-label="Email Me" className="text-muted-foreground hover:text-primary transition-colors">

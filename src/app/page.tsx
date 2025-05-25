@@ -10,14 +10,13 @@ import ContactFormSection from '@/components/sections/contact-form-section';
 
 export default function Home() {
   return (
-    <div className="flex flex-col min-h-screen bg-background">
+    <div className="flex flex-col min-h-screen">
       <Header />
       <main className="flex-grow">
         <HeroSection />
-        {/* Ensure subsequent sections have a background that contrasts with starry-night or Hero if it bleeds */}
-        <AboutMeSection /> 
+        <AboutMeSection />
         <TechStackSection />
-        <ProjectsSection />
+        <ProjectsSection  />
         <ExperienceSection />
         <AchievementsSection />
         <ContactFormSection />
