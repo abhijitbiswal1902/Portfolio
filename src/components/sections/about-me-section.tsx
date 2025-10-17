@@ -25,7 +25,7 @@ export default function AboutMeSection() {
               <h3 className="text-2xl font-semibold text-primary mb-2">Education</h3>
               <p className="text-muted-foreground text-lg font-medium">Dayananda Sagar College of Engineering, Bangalore</p>
               <p className="text-muted-foreground">B.Tech in Computer Science Engineering (Expected 2026)</p>
-              <p className="text-muted-foreground">CGPA: 8.79/10</p>
+              <p className="text-muted-foreground">CGPA: 8.82/10</p>
             </div>
           </div>
 
