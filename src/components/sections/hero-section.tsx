@@ -49,7 +49,7 @@ export default function HeroSection() {
           </p>
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-x-6 opacity-0 animate-fade-in-slide-up-delay-600">
             <Button asChild size="lg" variant="outline" className="border-primary text-primary hover:bg-primary/10 hover:text-primary shadow-lg hover:shadow-primary/30 transition-all duration-300 ease-in-out transform hover:scale-105">
-              <Link href="/ABHIJIT_BISWAL_JULY25.pdf" target="_blank" rel="noopener noreferrer">
+              <Link href="/ABHIJIT_BISWAL_OCT2025.pdf" target="_blank" rel="noopener noreferrer">
                 View Resume <FileText className="ml-2 h-5 w-5" />
               </Link>
             </Button>
